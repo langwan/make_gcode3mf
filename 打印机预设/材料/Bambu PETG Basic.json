@@ -1,0 +1,19 @@
+{
+    "type": "filament",
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "Bambu PETG Basic"
+    ],
+    "from": "User",
+    "inherits": "Bambu PETG Basic @BBL A1",
+    "name": "Bambu PETG Basic",
+    "supertack_plate_temp": [
+        "55"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "55"
+    ],
+    "version": "2.9.0.81"
+}

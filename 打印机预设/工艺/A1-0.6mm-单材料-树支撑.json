@@ -1,0 +1,25 @@
+{
+    "type": "process",
+    "compatible_printers": [
+        "Bambu Lab A1 0.6 nozzle",
+        "A1-0.6mm-无振动"
+    ],
+    "enable_support": "1",
+    "from": "User",
+    "independent_support_layer_height": "0",
+    "inherits": "0.20mm Strength @BBL A1",
+    "name": "A1-0.6mm-单材料-树支撑",
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "A1-0.6mm-单材料-树支撑",
+    "sparse_infill_pattern": "gyroid",
+    "support_interface_spacing": "0",
+    "tree_support_wall_count": "1",
+    "version": "2.9.0.75",
+    "wall_generator": "arachne",
+    "wall_loops": "3"
+}

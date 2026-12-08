@@ -1,0 +1,35 @@
+{
+    "type": "process",
+    "compatible_printers": [
+        "Bambu Lab X2D 0.4 nozzle",
+        "X2D-0.4mm"
+    ],
+    "from": "User",
+    "inherits": "0.20mm Standard @BBL X2D",
+    "name": "X2D-0.4mm-单材料-无支撑",
+    "print_extruder_id": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "2"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive E3D High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden E3D High Flow"
+    ],
+    "print_settings_id": "X2D-0.4mm-单材料-无支撑",
+    "skeleton_infill_density": "25%",
+    "skin_infill_density": "25%",
+    "sparse_infill_density": "25%",
+    "sparse_infill_pattern": "gyroid",
+    "version": "2.9.0.83",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "brim_type": "no_brim"
+}
