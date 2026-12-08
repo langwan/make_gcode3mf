@@ -1,0 +1,1 @@
+自动生成切片文件的python程序，来自 https://space.bilibili.com/401571418 痴货发明家
